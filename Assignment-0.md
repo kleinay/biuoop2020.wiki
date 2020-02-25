@@ -3,6 +3,15 @@
 The goal of this assignment is to get you through the technical requirements of the assignments of this course.
 You will not be graded for this assignment. However, we strongly suggest you submit it, to verify that you have all prerequisite ready and you understand all submission instructions before you get into "real" assignments.  
 
+## Personal Info Form
+
+For the sake of fluent grading of your assignment, we require every student in the course to fill 
+in a short [personal info form](https://forms.gle/VppN9xXf1LGq7oNy9). 
+This will help us match your submitted assignments with your name and ID, 
+track participants from an email threads, etc. 
+
+**Please Fill the form now before proceeding.**      
+
 ## Working Environment Guide
 
 We have prepared a detailed [technical guide](https://docs.google.com/document/d/1L5ryhn8VO73n19YRb6iNMXXYl0vDo0m84YIN3_Rd3Ao/edit?usp=sharing) 
