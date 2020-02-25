@@ -5,7 +5,8 @@ You will not be graded for this assignment. However, we strongly suggest you sub
 
 ## Working Environment Guide
 
-We have prepared a [technical guide](https://docs.google.com/document/d/1fLAqWWa7ni83FEy5p4L1nuF2rQc2P_rKQxDB5_zO9M4/edit?usp=sharing) with general things you should probably know, especially when working from Windows. Have a look.
+We have prepared a detailed [technical guide](https://docs.google.com/document/d/1L5ryhn8VO73n19YRb6iNMXXYl0vDo0m84YIN3_Rd3Ao/edit?usp=sharing) 
+with general things you should probably know, especially when working from Windows. Have a look.
 
 ## Install Java
 
@@ -74,7 +75,8 @@ Hi
 
 You will submit your assignments through the [Submission System](http://submit.cs.biu.ac.il)
 
-Please read the general [[Submission Instructions]] for the course. You must follow these instructions for every assignment in this course.
+Please read the general [[Submission Instructions]] for the course. 
+You must follow these instructions for every assignment in this course.
 
 Read and follow the instructions in the [[CodingStyle]] page. 
 

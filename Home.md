@@ -5,9 +5,9 @@
 
 **TAs**:<br> 
 Arie Katan<br>
-Ariel ..<br>
+Ariel Vetzler<br>
 Ayal Klein<br>
-Yoav ..<br>
+Yoav Gilor<br>
 
 ### About
 
