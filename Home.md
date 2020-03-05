@@ -14,7 +14,7 @@ Yoav Gilor<br>
 This course intends to teach the basics of object-oriented programming, through programming in the Java programming language.
 
 ### Course Material
-TBD
+On the [piazza](https://piazza.com/biu.ac.il/spring2020/oop/resources).
 
 ### Optional Reading
 

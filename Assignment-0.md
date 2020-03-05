@@ -1,7 +1,8 @@
 ## Setup Assignment
 
 The goal of this assignment is to get you through the technical requirements of the assignments of this course.
-You will not be graded for this assignment. However, we strongly suggest you submit it, to verify that you have all prerequisite ready and you understand all submission instructions before you get into "real" assignments.  
+You will not be graded for this assignment. However, we strongly suggest you submit it, to verify that 
+you have all prerequisite ready and you understand all submission instructions before you get into "real" assignments.  
 
 ## Personal Info Form
 
@@ -85,8 +86,9 @@ Hi
 You will submit your assignments through the [Submission System](http://submit.cs.biu.ac.il)
 
 Please read the general [[Submission Instructions]] for the course. 
-You must follow these instructions for every assignment in this course.
+You must fully understand and follow these instructions for every assignment in this course.
+Now is a good time to carefully read it and to follow the instructions provided there. 
 
 Read and follow the instructions in the [[CodingStyle]] page. 
 
-You may ask questions on [piazza] (TBD).
+You may ask questions on [piazza](https://piazza.com/class/k71zixwdb8t11c).

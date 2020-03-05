@@ -8,26 +8,71 @@ Please follow them completely, or we will not be able to grade you code, and you
 All your other code should reside under the `src` directory. 
 You can create other directories if you want.
 * When compiling your code, we will export the compiled `.class` files into a sub-directory named `bin`. 
-This is a common project structure.  
+This is a common project structure. 
+* Your extracted zip directory (to which we refer as your _root directory_) should include a file named `build.xml` (See next section).  
 * We may ask you to call certain classes in certain names. Please do so.
 
+## ANT - A New Build Tool
+
+In your "Introduction to Computing" course, you have learned about a simple utility named `makefile`. 
+You have used a makefile to organize your compilation neatly, 
+so that instead of typing a complex or cumbersome command every time you wnat to rebuild your project,
+you could just type `make compile` and the makefile knew what to do.
+
+You should now understand that `makefile` is just one instance (in fact, a quite primitive one) 
+of a class of software programs termed **build tools**.
+Build tools are programs that automate the creation of executable applications from source code. 
+They are aiding software development by automating a wide variety of tasks 
+that software developers do in their day-to-day activities, such as: 
+* Managing and downloading dependencies.
+* Compiling source code into binary code.
+* Packaging that binary code.
+* Running tests.
+* Deployment to production systems.
+
+Throughout the assignments of this course, we will use [Apache Ant](https://ant.apache.org/) as our build tool.
+Ant is a simple build tool; Nowadays, real-world Java projects use more powerful build tools 
+such as Maven, SBT or Mill. However, it fits our purpose, and it does provide important utilities 
+that will aid us to unify the testing of your assignment across platforms.
+      
+In Ant, the main configuration file is called `build.xml`, which is somewhat equievalent 
+to the `makefile` you are already familiar with. 
+As you can understand from its extension, it is an [XML](https://en.wikipedia.org/wiki/XML) file, 
+which specify a certain format for files so that machines can unambiguously retrieve information from it.  
+Similarly to `makefile`, the `build.xml` file specifies certain _targets_ 
+(i.e. automated tasks you'll want to use over and over again) and how to perform them.
+After writing a `build.xml` and putting it in your current directory, 
+you can execute a target by running the command `ant <target-name>`. 
+This will invoke the `Ant` software, which in turn will search for and read the `build.xml` 
+and perform the the specified task.
+For more information about Ant, refer to online tutorials such as [tutorialspoint](https://www.tutorialspoint.com/ant/index.htm).
+
+Fortunately, we provide you in each assignment with a suitable build.xml file that will fit all your needs.
+Your requirements are:
+1. Download and install Apache Ant on your personal computer (where you develop your code).
+2. Download our provided `build.xml` and put it under the root directory.
+3. Before you submit, test your assignment by compiling and running it **using Ant**.
+It's crucial that you do so (and don't rely on the IDE `run` button for example)
+because our graders will use ant to compile and run you code - so this is your test.
+
+To compile all your source files (which as mentioned, should reside in the `src` subdirectory), run: `
+ant compile`. To execute a program, use `ant run` when there is only one main class. 
+In some of the assignments you have multiple tasks for which we instruct you to provide more than one main class 
+(that is, a class with a `main` function you can run); 
+in that case execute each task with `ant runI` 
+(`I` being the task number). 
+
+### What we will run on your submission 
 
 We should be able to run the following commands (on unix) to run your code:
 ```bash
 unzip ass1.zip
-[compilation command]
-[execution command]
+ant compile
+ant run
 ```
 
-where `[compilation command]` and `[execution command]` will be defined for you in each assignment description.
-
-**TIP** you may want to also run the [checkstyle](CodingStyle) on all your code when testing your code, 
-and verify that it runs smoothly before you submit.
-
-**TIP2** You may want to pack together commands you’ll use frequently throughout your development process,
-that is - compilation, execution, and checkstyle. 
-You are encouraged, but not obligated, to use a [makefile](makefile-template.md)
-for this purpose. 
+**Checkstyle**
+* You must follow the [coding style](CodingStyle.md) and pass the checkstyle test with no errors.
 
 **User IDs**
 
