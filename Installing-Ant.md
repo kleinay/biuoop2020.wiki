@@ -10,13 +10,15 @@ on your computer.
 
 ### Download  
 
+* For Mac, you can simply install ant using `brew install ant`. (`brew` needs to be installed before) 
+
 * Download [Apache-Ant-1.10.7 binaries](http://apache.spd.co.il//ant/binaries/apache-ant-1.10.7-bin.zip). 
  It is a zip file.
 
 * Unzip the zip file to a convenient location (e.g. `C:\Users\User`). 
 To unzip on Windows, you can use [7-zip](https://www.7-zip.org/) or similar programs. 
 
-### Set environment variables
+### Set environment variables (Windows and Linux)
 
 * Create a new environment variable called ANT_HOME that points to the 
 Ant installation folder, in our example, the `C:\User\User\apache-ant-1.10.7-bin` folder.
