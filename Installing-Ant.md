@@ -10,7 +10,7 @@ on your computer.
 
 ### Download  
 
-For Mac, you can simply install ant using `brew install ant`. (`brew` needs to be installed before). Then, you can skip the next section.
+For Mac users who use brew to install packages (highly recommended in general), you can simply install ant using `brew install ant` and move to Verify Installation. 
 
 For Windows and Linux, proceed as follows:
 
