@@ -10,7 +10,9 @@ on your computer.
 
 ### Download  
 
-* For Mac, you can simply install ant using `brew install ant`. (`brew` needs to be installed before). Then, you can skip the next section.
+For Mac, you can simply install ant using `brew install ant`. (`brew` needs to be installed before). Then, you can skip the next section.
+
+For Windows and Linux, proceed as follows:
 
 * Download [Apache-Ant-1.10.7 binaries](http://apache.spd.co.il//ant/binaries/apache-ant-1.10.7-bin.zip). 
  It is a zip file.
