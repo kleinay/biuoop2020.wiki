@@ -4,7 +4,7 @@
 **Instructor**: Dr. Yael Amsterdamer
 
 **TAs**:<br> 
-Arie Katan<br>
+Arie Cattan<br>
 Ariel Vetzler<br>
 Ayal Klein<br>
 Yoav Gilor<br>
