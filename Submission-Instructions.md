@@ -49,7 +49,7 @@ For more information about Ant, refer to online tutorials such as [tutorialspoin
 
 Fortunately, we provide you in each assignment with a suitable build.xml file that will fit all your needs.
 Your requirements are:
-1. [Download and install Apache Ant](Installing-Ant.md) on your personal computer (where you develop your code).
+1. [[Installing Ant]] on your personal computer (where you develop your code).
 2. Download our provided `build.xml` and put it under the root directory.
 3. Before you submit, test your assignment by compiling and running it **using Ant**.
 It's crucial that you do so (and don't rely on the IDE `run` button for example)
