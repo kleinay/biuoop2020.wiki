@@ -72,7 +72,7 @@ ant run
 ```
 
 **Checkstyle**
-* You must follow the [coding style](CodingStyle.md) and pass the checkstyle test with no errors.
+* You must follow the [[CodingStyle]] and pass the checkstyle test with no errors.
 
 **User IDs**
 
