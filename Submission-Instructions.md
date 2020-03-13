@@ -16,7 +16,7 @@ This is a common project structure.
 
 In your "Introduction to Computing" course, you have learned about a simple utility named `makefile`. 
 You have used a makefile to organize your compilation neatly, 
-so that instead of typing a complex or cumbersome command every time you wnat to rebuild your project,
+so that instead of typing a complex or cumbersome command every time you want to rebuild your project,
 you could just type `make compile` and the makefile knew what to do.
 
 You should now understand that `makefile` is just one instance (in fact, a quite primitive one) 
@@ -49,7 +49,7 @@ For more information about Ant, refer to online tutorials such as [tutorialspoin
 
 Fortunately, we provide you in each assignment with a suitable build.xml file that will fit all your needs.
 Your requirements are:
-1. Download and install Apache Ant on your personal computer (where you develop your code).
+1. [Download and install Apache Ant](Installing-Ant.md) on your personal computer (where you develop your code).
 2. Download our provided `build.xml` and put it under the root directory.
 3. Before you submit, test your assignment by compiling and running it **using Ant**.
 It's crucial that you do so (and don't rely on the IDE `run` button for example)
