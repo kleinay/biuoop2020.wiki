@@ -59,3 +59,19 @@ java -jar checkstyle-5.7-all.jar -c biuoop.xml FailingCheckstyleCode.java
 You should see many checkstyle errors.
 
 Fix the code so that checkstyle does not produce any more errors.
+
+### Checkstyle in IntelliJ
+There is a [plugin](https://plugins.jetbrains.com/plugin/1065-checkstyle-idea) for integrating checkstyle in IntelliJ.
+1. Go to Settings (Ctrl + Alt + S) -> Plugins -> search for "checkstyle", install "CheckStyle-IDEA" and reload IntelliJ.
+2. Go to Settings -> Editor -> Inspections -> make sure you activate the Checkstyle inspection
+3. To configure the checkstyle with our configuration file (biuoop.xml): Settings -> Other Settings -> Checkstyle. There:
+    - In Checkstyle version, select 8.0.
+    - Under Configuration File, click Add (+). 
+    Provide a name (Description) and then Browse to the biuoop.xml configuration file we have provided. 
+    Click Next and Finish. Then, back in the Settings window, click Apply. 
+
+Now, you have a Checkstyle panel in the bottom pane.
+Click it. You can run a check on a certain file or all on all files in the project. 
+You will see the problems also as code inspection inside the main window, 
+similar to error corrections in Word. 
+Hover the mouse on the highlighted code fragment to see the checkstyle error message.
