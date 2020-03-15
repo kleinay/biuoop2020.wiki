@@ -1,6 +1,6 @@
-<h1>Assignment 1</h1>
+#Assignment 1
 
-- Please submit the following files:
+- Your assignment includes three main classes:
 
     * AveragePrimes.java
     * TriangleCheck.java
@@ -8,14 +8,15 @@
 
 - Please submit the files no later then 25/03/2020 at 23:59.
 - Algorithm efficiency will not be checked in this assignment.
-- Reminder: Your code should follow the [[CodingStyle]],  Download the [Check Style](https://github.com/kleinay/biuoop2020/wiki/CodingStyle) files in order to make sure your [coding style](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf) is correct.
-<h2>Task 1</h2>
-<p>Write the  class</p>
+- Reminder: Follow the Your code should follow the [[CodingStyle]],  Download the [Check Style](https://github.com/kleinay/biuoop2020/wiki/CodingStyle) files in order to make sure your [coding style](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf) is correct.
+##Task 1
+Write the  class
 
     public class AveragePrimes
 
 Which receives an Integer n as an argument and prints out the average of all [prime numbers](https://en.wikipedia.org/wiki/Prime_number) between 2 and n. (including 2 and n)
-<p>For example we can use n=5.
+
+For example we can use n=5.
 The prime numbers between 2 and 5 are: 2,3,5</p><p>
 Their average is: (2+3+5)/3 = 3.33</p><p>
 If the input argument is 1 or lower, the program should print “Invalid value”.</p><p>
@@ -25,7 +26,7 @@ Please notice:
 * You can assume the inputs will be numbers.
 
 Examples:
-</p>
+
 
     >>java AveragePrimes 5
     3.3333333333333335
@@ -33,7 +34,7 @@ Examples:
     >>java AveragePrimes 99
     42.4
 
-<h2>Task 2</h2>
+##Task 2
 Write the class :
 
     public class TriangleCheck
@@ -68,7 +69,7 @@ You can assume the inputs will be numbers.
     >>java TriangleCheck 3 4 12
     not triangle
 
-<h2>Task 3</h2>
+##Task 3
 Write the class
 
     public class CharCount
@@ -103,7 +104,7 @@ Examples:
     Invalid input
 
 
-<h3>Helpful tips:</h3>
+###Helpful tips:
 * Inside your `main` function, you receive the command line arguments as an array of Strings:
 `public static void main(String[] args)` 
 * If you have a string str and an array arr :
@@ -113,11 +114,11 @@ Examples:
 * Get element from array by index - [arr.index](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/reflect/Array.html)
 * Get char from string by index - [str.charAt(index)](https://docs.oracle.com/en/java/javase/13/docs/api/java.base/java/lang/String.html#charAt(int))
 
-<h3> build.xml file </h3>
+#### build.xml file 
 Download our provided [build.xml](https://github.com/kleinay/biuoop2020/wiki/data/ass1/build.xml) 
 and put it under the main directory of your assignment (in the same directory where you have a `src` subdirectory). 
 
-<h4>Running Your Tasks</h4>
+#### Running Your Tasks
 <p>In order to compile and run your project, 
 open the command prompt, navigate to the assignment directory, 
 and type the desired `ant` commands:
