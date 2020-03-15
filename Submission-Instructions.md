@@ -12,6 +12,16 @@ This is a common project structure.
 * Your extracted zip directory (to which we refer as your _root directory_) should include a file named `build.xml` (See next section).  
 * We may ask you to call certain classes in certain names. Please do so.
 
+
+**Checkstyle**
+* You must follow the [[CodingStyle]] and pass the checkstyle test with no errors.
+
+**User IDs**
+
+* On the main class `.java` file (or any file with a `main` function), 
+add your ID in a comment on the head of the file. 
+
+
 ## ANT - A New Build Tool
 
 In your "Introduction to Computing" course, you have learned about a simple utility named `makefile`. 
@@ -62,6 +72,19 @@ In some of the assignments you have multiple tasks for which we instruct you to 
 in that case execute each task with `ant runI` 
 (`I` being the task number). 
 
+In the `build.xml` we will provide for each assignment, you will also have:
+ * a `clean` target for cleaning up the binaries you have compiled. 
+ Please use it before you zip your assignment's root directory - you should not submit any `.class` files.
+ * a `check` target - this is for your convenience. 
+ If you copy our provided `checkstyle-5.7-all.jar` and `biuoop.xml` to your root directory, 
+ `ant check` will run the checkstyle on all the `.java` files under `src` (and recursively its subdirectories, if any). 
+
+You should download the `build.xml` file we will provide in the assignment, and include it 
+without changes in the zip directory you submit. 
+This is mainly for the convenience of grading your assignments.
+You are required to verify your assignment is properly compiling and running using 
+ant, since this is how graders will check your work.   
+
 ### What we will run on your submission 
 
 We should be able to run the following commands (on unix) to run your code:
@@ -71,14 +94,10 @@ ant compile
 ant run
 ```
 
-**Checkstyle**
-* You must follow the [[CodingStyle]] and pass the checkstyle test with no errors.
-
-**User IDs**
-
-* On the main class `.java` file (or any file with a `main` function), 
-add your ID in a comment on the head of the file. 
-
+To execute a `run` target with command line arguments (e.g. `10`, `arg2`, `3`), run:
+```bash
+ant -Dargs="10 arg2 3” run
+```
 
 
 ### An example
