@@ -1,4 +1,3 @@
-#Assignment 1
 
 - Your assignment includes three main classes:
 
@@ -9,7 +8,7 @@
 - Please submit the files no later then 25/03/2020 at 23:59.
 - Algorithm efficiency will not be checked in this assignment.
 - Reminder: Follow the [[Submission-Instructions]].
-##Task 1
+## Task 1
 Write the  class
 
     public class AveragePrimes
@@ -17,9 +16,11 @@ Write the  class
 Which receives an Integer n as an argument and prints out the average of all [prime numbers](https://en.wikipedia.org/wiki/Prime_number) between 2 and n. (including 2 and n)
 
 For example we can use n=5.
-The prime numbers between 2 and 5 are: 2,3,5</p><p>
-Their average is: (2+3+5)/3 = 3.33</p><p>
-If the input argument is 1 or lower, the program should print “Invalid value”.</p><p>
+The prime numbers between 2 and 5 are: 2,3,5
+
+Their average is: (2+3+5)/3 = 3.33
+
+If the input argument is 1 or lower, the program should print “Invalid value”.
 
 Please notice:
 * A prime number is a number which divides only by 1 and by itself.
@@ -34,8 +35,9 @@ Examples:
     >>java AveragePrimes 99
     42.4
 
-##Task 2
-Write the class :
+## Task 2
+
+Write the class:
 
     public class TriangleCheck
 
@@ -69,7 +71,7 @@ You can assume the inputs will be numbers.
     >>java TriangleCheck 3 4 12
     not triangle
 
-##Task 3
+## Task 3
 Write the class
 
     public class CharCount
@@ -104,7 +106,7 @@ Examples:
     Invalid input
 
 
-###Helpful tips:
+### Helpful tips:
 * Inside your `main` function, you receive the command line arguments as an array of Strings:
 `public static void main(String[] args)` 
 * If you have a string str and an array arr :
@@ -119,7 +121,7 @@ Download our provided [build.xml](https://github.com/kleinay/biuoop2020/wiki/dat
 and put it under the main directory of your assignment (in the same directory where you have a `src` subdirectory). 
 
 #### Running Your Tasks
-<p>In order to compile and run your project, 
+In order to compile and run your project, 
 open the command prompt, navigate to the assignment directory, 
 and type the desired `ant` commands:
 
