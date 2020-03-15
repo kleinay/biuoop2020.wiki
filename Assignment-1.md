@@ -8,7 +8,7 @@
 
 - Please submit the files no later then 25/03/2020 at 23:59.
 - Algorithm efficiency will not be checked in this assignment.
-- Reminder: Follow the Your code should follow the [[CodingStyle]],  Download the [Check Style](https://github.com/kleinay/biuoop2020/wiki/CodingStyle) files in order to make sure your [coding style](https://www.oracle.com/technetwork/java/codeconventions-150003.pdf) is correct.
+- Reminder: Follow the [[Submission-Instructions]].
 ##Task 1
 Write the  class
 
