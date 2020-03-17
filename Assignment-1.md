@@ -124,7 +124,8 @@ and put it under the main directory of your assignment (in the same directory wh
 In order to compile and run your project, 
 open the command prompt, navigate to the assignment directory, 
 and type the desired `ant` commands:
-
-       >> ant compile
-       >> ant -Dargs="henry is thinking on muffins f" run3 
+```bash
+>> ant compile
+>> ant -Dargs="henry is thinking on muffins f" run3 
+```
 The last command will run target `run3` (corresponding to "Task 3"), and pass in "henry is thinking on muffins f" as command line arguments.

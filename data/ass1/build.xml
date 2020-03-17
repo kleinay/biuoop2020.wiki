@@ -41,8 +41,8 @@
 	<target name="check">
         <java jar="checkstyle-5.7-all.jar" fork="true">
 			<arg line="-c biuoop.xml" />
-			<arg pathref="sourceFiles" />
-		</java>
+            <arg line="src/*.java" />
+        </java>
     </target>
 
 </project>
