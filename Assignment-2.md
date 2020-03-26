@@ -378,6 +378,11 @@ As before, this program is invoked from the commandline, and each argument is a 
 > java -cp biuoop-1.4.jar:bin MultipleFramesBouncingBallsAnimation 12 2 3 4 2 9
 ```
 
+  
+  Your window should look something like this:
+  ![multipleFrame](images/MultipleFramesBouncingBall.PNG)
+
+
 (As before, the number of balls is not fixed, but you can assume an even number of balls. We note that it is a much better practice to somehow handle also the case of a non-even number of balls.)
   
 
