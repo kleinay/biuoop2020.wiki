@@ -297,7 +297,6 @@ will:
 
 Each printing should be performed on its own line, do not add extra text, and do not add spaces between the lines.
 
-Your makefile should have a `run` target to run the ExpressiosTest main class.
 
 **String representation rules**
 * Num can have floating point: `2.0`
