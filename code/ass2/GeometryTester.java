@@ -3,6 +3,18 @@
  */
 public class GeometryTester {
 
+    final static double Comparison_threshold = 0.00001;
+
+    /**
+     *
+     * @param a
+     * @param b
+     * @return
+     */
+    public static boolean doubleEquals(double a, double b) {
+        return  Math.abs(a - b) < GeometryTester.Comparison_threshold;
+    }
+
     /**
      * The method is in charge of testing the Point class.
      *
@@ -13,23 +25,23 @@ public class GeometryTester {
         Point p1 = new Point(12, 2);
         Point p2 = new Point(9, -2);
 
-        if (p1.getX() != 12) {
+        if (!doubleEquals(p1.getX(), 12)) {
             System.out.println("Test p1.getX() failed.");
             mistake = true;
         }
-        if (p1.getY() != 2) {
+        if (!doubleEquals(p1.getY(),2)) {
             System.out.println("Test p1.getY() failed.");
             mistake = true;
         }
-        if (p1.distance(p1) != 0) {
+        if (!doubleEquals(p1.distance(p1), 0)) {
             System.out.println("Test distance to self failed.");
             mistake = true;
         }
-        if (p1.distance(p2) != p2.distance(p1)) {
+        if (!doubleEquals(p1.distance(p2), p2.distance(p1))) {
             System.out.println("Test distance symmetry failed.");
             mistake = true;
         }
-        if (p1.distance(p2) != 5) {
+        if (!doubleEquals(p1.distance(p2),5)) {
             System.out.println("Test distance failed.");
             mistake = true;
         }
@@ -83,7 +95,9 @@ public class GeometryTester {
      */
     public static void main(String[] args) {
         GeometryTester tester = new GeometryTester();
-        tester.testPoint();
-        tester.testLine();
+        if (tester.testPoint() && tester.testLine())
+            System.out.println("Test Completed Successfully!");
+        else
+            System.out.println("Found failing tests.");
     }
 }
