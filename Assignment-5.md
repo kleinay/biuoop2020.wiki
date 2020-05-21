@@ -249,7 +249,7 @@ How?
 ## Part 3 -- Keeping track of scores
 
 We would like to be able to keep a score - the player should receive some points whenever
-the ball hits a block. We will implement the following scoring rule: hitting a block is worth 5 points, and destroying a block is worth and additional 10 points. Clearning an entire level (destroying all blocks) is worth another 100 points.
+the ball hits a block. We will implement the following scoring rule: hitting a block is worth 5 points. Clearning an entire level (destroying all blocks) is worth another 100 points.
 
 ### Keeping track of scores
 
