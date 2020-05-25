@@ -107,7 +107,7 @@ public interface HitListener {
 
 ```
 
-Modify `Block` so that it implements the `HitNotifier` interface. Make sure to also add a `notifyHit(Ball hitter)` method to `Block`, which will be called whenever a `hit()` occurs, and notifiers all of the registered HitListener objects by calling their `hitEvent` method.
+Modify `Block` so that it implements the `HitNotifier` interface. Make sure to also add a `notifyHit(Ball hitter)` method to `Block`, which will be called whenever a `hit()` occurs, and will notify all of the registered HitListener objects by calling their `hitEvent` method.
 
 ```java
 public class Block implements Collidable, Sprite, HitNotifier {
