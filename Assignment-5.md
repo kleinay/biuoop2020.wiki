@@ -20,8 +20,6 @@ We will be adding the following capabilities:
 
 In terms of object-oriented techniques, the main new technique we will be using is the `Listener` pattern (also called `Observer`).  You can also use inheritance if you find use for it.
 
-Finally, in this assignment you will create an executable `jar` file, that will contain your compiled code in a single file instead of spread out over many `.class` files.
-
 ## Part 0: Code Organization Into Packages
 
 By this point, your project probably has a non-trivial number of classes.  You may want to organize them into **packages**.  Java packages provide a mechanism of grouping related pieces of code together, and separating less-related ones. 
@@ -109,7 +107,7 @@ public interface HitListener {
 
 ```
 
-Modify `Block` so that it implements the `HitNotifier` interface. Make sure to also add a `notifyHit(Ball hitter)` method to `Block`, which will be called whenever a `hit()` occurs, and notifiers all of the registered HitListener objects by calling their `hitEvent` method.
+Modify `Block` so that it implements the `HitNotifier` interface. Make sure to also add a `notifyHit(Ball hitter)` method to `Block`, which will be called whenever a `hit()` occurs, and will notify all of the registered HitListener objects by calling their `hitEvent` method.
 
 ```java
 public class Block implements Collidable, Sprite, HitNotifier {
@@ -155,7 +153,7 @@ In order to see if our listener is working, lets implement a simple HitListener 
 ```java
 public class PrintingHitListener implements HitListener {
    public void hitEvent(Block beingHit, Ball hitter) {
-      System.out.println("A Block with " + beingHit.getHitPoints() + " points was hit.");
+      System.out.println("A Block was hit.");
    }
 }
 ```
@@ -177,7 +175,7 @@ public class BlockRemover implements HitListener {
 
    public BlockRemover(Game game, Counter removedBlocks) { ... }
 
-   // Blocks that are hit and reach 0 hit-points should be removed
+   // Blocks that are hit should be removed
    // from the game. Remember to remove this listener from the block
    // that is being removed from the game.
    public void hitEvent(Block beingHit, Ball hitter) { ... }
@@ -251,7 +249,7 @@ How?
 ## Part 3 -- Keeping track of scores
 
 We would like to be able to keep a score - the player should receive some points whenever
-the ball hits a block. We will implement the following scoring rule: hitting a block is worth 5 points, and destroying a block is worth and additional 10 points. Clearning an entire level (destroying all blocks) is worth another 100 points.
+the ball hits a block. We will implement the following scoring rule: hitting a block is worth 5 points. Clearning an entire level (destroying all blocks) is worth another 100 points.
 
 ### Keeping track of scores
 
