@@ -1,4 +1,4 @@
-Due date (updated): June 17th, 2020. 23:59.
+Due date (updated): June 18th, 2020. 23:59.
 
 Responsible TA: Ayal Klein
 
@@ -24,12 +24,12 @@ We start by performing some code reorganization which will be useful soon.
 
 ### Extracting the Animation Loop code from Game to its own class
 
-A central component of the Game class is the main loop in the `playOneTurn()` method.
+A central component of the Game class is the main loop in the `run()` method.
 
 Recall, the loop probably looks something like this:
 
 ```java
-public void playOneTurn() {
+public void run() {
    //...
    while (true) {
       long startTime = System.currentTimeMillis(); // timing
@@ -64,7 +64,7 @@ We would like to separate the GUI and frame-rate management code (which is gener
 One way to achieve this kind of separation is by using _template methods_:
 
 ```java
-public void playOneTurn() {
+public void run() {
    //...
    while (!this.shouldStop()) { // shouldStop() is in charge of stopping condition.
       long startTime = System.currentTimeMillis(); // timing
@@ -122,9 +122,12 @@ public class AnimationRunner {
 }
 ```
 
-The AnimationRunner takes an Animation object and runs it. Now, we implement the task-specific information in the Animation object, and run it using the loop in the `AnimationRunner` class. (Note that now the `AnimationRunner` has `framesPerSecond` as a member, which should be set in the constructor. You should use a frame rate of 60 frames per second.)
+The AnimationRunner takes an Animation object and runs it. 
+Now, we implement the task-specific information in the Animation object, 
+and run it using the loop in the `AnimationRunner` class. (Note that now the `AnimationRunner` has `framesPerSecond` as a member, which should be set in the constructor. You should use a frame rate of 60 frames per second.)
 
-We can now change the code of the Game class to work with the AnimationRunner. We will make Game implement the `Animation` interface, and change `playOneTurn` to use the `AnimationRunner` to drive the Game.
+We can now change the code of the Game class to work with the AnimationRunner. 
+We will make Game implement the `Animation` interface, and change `Game.run` to use the `AnimationRunner` to drive the Game.
 
 ```java
 public class Game implements Animation {
@@ -133,12 +136,12 @@ public class Game implements Animation {
    // ...
    public boolean shouldStop() { return !this.running; }
    public void doOneFrame(DrawSurface d) {
-      // the logic from the previous playOneTurn method goes here.
+      // the logic from the previous run method goes here.
       // the `return` or `break` statements should be replaced with
       // this.running = false;
    }
    
-   public void playOneTurn() {
+   public void run() {
       this.createBallsOnTopOfPaddle(); // or a similar method
       this.running = true;
       // use our runner to run the current animation -- which is one turn of
@@ -192,12 +195,14 @@ Make sure your game works and supports pausing and resuming.
 
 This section is not mandatory. If you choose to implement it, and implement it correctly, you will gain **12 points bonus**. 
 
-At the beginning of a level, and after a player loses a life, we would like to have a few seconds of wait before the game starts. The feature we will add now is an on-screen countdown from 3 to 1, which will show up at the beginning of each turn. Only after the countdown reaches zero, things will start moving and we will start with the game play.
+At the beginning of a level (you currently have only one, but soon you will implement more), 
+we would like to have a few seconds of wait before the game starts. The feature we will add now is an on-screen countdown from 3 to 1, which will show up at the beginning of each turn. 
+Only after the countdown reaches zero, things will start moving and we will start with the game play.
 
 To do this, we will implement a `CountdownAnimation` and run it before the game at each turn.
 
 ```java
-   public void playOneTurn() {
+   public void run() {
       this.createBallsOnTopOfPaddle(); // or a similar method
       this.runner.run(new CountdownAnimation(...)); // countdown before turn starts.
       // use our runner to run the current animation -- which is one turn of
@@ -228,7 +233,7 @@ Implement the CountdownAnimation and add it to the game. Use a countdown from 3 
 
 ## Part 2 -- Multiple Levels
 
-Our game only has one level. We will now add support for multiple levels: whenever we clear all the blocks on one level, we move to another, more challenging one.  The lives and the scores should carry on from level to level.  If we finish the last level, we win the game.
+Our game only has one level. We will now add support for multiple levels: whenever we clear all the blocks on one level, we move to another, more challenging one.  The score should carry on from level to level.  If we finish the last level, we win the game.
 
 Levels can differ by:
 * The background color.
@@ -307,7 +312,9 @@ Check that things work: start by playing a single level each time. Modify your `
 
 ### The GameFlow class
 
-Now that we can support different level layouts, we will add support for moving from one level to the next.  For this, we will create a new class called `GameFlow`. This class will be in charge of creating the differnet levels, and moving from one level to the next.
+Now that we can support different level layouts, we will add support for moving from one level to the next.  
+For this, we will create a new class called `GameFlow`. 
+This class will be in charge of creating the different levels, and moving from one level to the next.
 
 ```java
 public class GameFlow {
@@ -325,11 +332,11 @@ public class GameFlow {
 
          level.initialize();
 
-         while (level has more blocks and player has more lives) {
-            level.playOneTurn();
+         while (level has more blocks and balls) {
+            level.run();
          }
 
-         if (no more lives) {
+         if (no more balls) {
             break;
          }
 
@@ -344,12 +351,12 @@ create a GameFlow and run it with the list of four LevelInformation created abov
 
 ### Loose-ends
 
-The _score_ and _lives_ should be kept across levels, throughout the entire game. They should be created and kept at the GameFlow, not the GameLevel, and only passed to the game level as parameters so it could update them.  Make sure that this is indeed the case, and the score and lives are kept across different levels.
+The _score_  should be kept across levels, throughout the entire game. It should be created and kept at the GameFlow, not the GameLevel, and only passed to the game level as a parameter so it could update it.  Make sure that this is indeed the case, and the score is kept across different levels.
 
 ## Part 3 -- End Screen
 
-As a last touch, we will add an "end screen" to the game. Once the game is over (either the player run out of lives or managed to clear all the levels), we will display the final score.
-If the game ended with the player losing all his lives, the end screen should display the message "Game Over. Your score is X" (X being the final score). If the game ended by clearing all the levels, the screen should display "You Win! Your score is X".
+As a last touch, we will add an "end screen" to the game. Once the game is over (either the player died, or he managed to clear all the levels), we will display the final score.
+If the game ended with the player dying (i.e. all balls fall off the screen), the end screen should display the message "Game Over. Your score is X" (X being the final score). If the game ended by clearing all the levels, the screen should display "You Win! Your score is X".
 
 The "end screen" should persist until the space key is pressed. After the space key is pressed, your program should terminate.
 
@@ -430,8 +437,6 @@ will run a game with the levels 1, 3, 2, 1, 1, 3, 4, 3.
 
 Your game should behave similarly to the following example: [ass6example.jar](ass6/ass6example.jar). 
 In order to run the example, download it to your computer, and then type (at the console) `java -jar ass6example.jar`.
-
-Start the game with 7 lives.
 
 The countdown before each turn should start from 3 and last for 2 seconds.
 
