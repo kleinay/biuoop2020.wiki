@@ -437,4 +437,8 @@ Like in the previous assignment, it is OK to have the `hashCode` checkstyle erro
 
 
 
+## Clarifications and expected questions
 
+* Yes, you can change signatures to add more arguments to methods and constructors.
+* You are allowed to change the code from the snippets we provided here - 
+they are meant to guide your work, not to restrain it. 
