@@ -3,6 +3,10 @@ Due date: June 30, 2020. 23:59.
 Responsible TA: Arie Cattan
 
 
+## Update (9.6.2020)
+
+Examples of block and level definitions can be found in [this folder](ass7/resources.zip). 
+
 # Java I/O: Reading and Writing Files
 ## High-scores, level-specification files.
 
