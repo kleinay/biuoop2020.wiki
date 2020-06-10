@@ -40,7 +40,7 @@ sdef symbol:- width:30
 #### Overview
 This examples demonstates using images as block and the use of defaults in the block defintion file.
 
-####level_definition.txt
+#### level_definition.txt
 ```
 START_LEVEL
 level_name:Welcome to the Jungle
@@ -63,7 +63,7 @@ START_BLOCKS
 END_BLOCKS
 END_LEVEL
 ```
-####jungle_block_definitions.txt
+#### jungle_block_definitions.txt
 ```
 # default values for blocks
 default height:25 width:50 stroke:color(black)
@@ -84,7 +84,7 @@ sdef symbol:- width:50
 #### Overview
 This examples demonstrates the use of many types of blocks and a complex layout.
 
-####level_definition.txt
+#### level_definition.txt
 ```
 START_LEVEL
 level_name: Retro Arrows
@@ -113,7 +113,7 @@ ggggggggggggggg
 END_BLOCKS
 END_LEVEL
 ```
-####arrows_block_definitions.txt
+#### arrows_block_definitions.txt
 ```
 # default values for blocks
 default height:25 width:50 stroke:color(black)
@@ -130,7 +130,7 @@ bdef symbol:o fill:color(orange)
 sdef symbol:- width:50
 
 ```
-####Screenshot
+#### Screenshot
 ![Screenshot](ass6/retro_arrows.png)
 
 ## Example 4: Final Four (V2)
@@ -138,7 +138,7 @@ sdef symbol:- width:50
 #### Overview
 This examples demonstrates the translation of a level we created in the previous assignment to the new format.
 
-####level_definition.txt
+#### level_definition.txt
 ```
 START_LEVEL
 level_name: Final Four (V2)
@@ -165,7 +165,7 @@ ccccccccccccccc
 END_BLOCKS
 END_LEVEL
 ```
-####final_four_block_definitions.txt
+#### final_four_block_definitions.txt
 ```
 # default values for blocks
 default height:25 width:50 stroke:color(black)
@@ -184,7 +184,7 @@ bdef symbol:c fill:color(cyan)
 sdef symbol:- width:50
 
 ```
-####Screenshot
+#### Screenshot
 ![Screenshot](ass6/final_four.png)
 
 
