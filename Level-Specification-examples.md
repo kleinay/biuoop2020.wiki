@@ -190,5 +190,5 @@ sdef symbol:- width:50
 
 ### Resource pack
 
-The resource pack used for the examples can be downloaded: [exampleResources.zip](ass6/exampleResources.zip)
+The resource pack used for the examples can be downloaded: [exampleResources.zip](ass7/resources.zip)
 
