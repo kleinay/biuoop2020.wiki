@@ -1,7 +1,7 @@
 ## Example 1: Square Moon
 
 ### Overview
-This examples demonstates using background image and a single block type (no border) with 3 hitpoints and diffrent colors for every amount of hitpoints left.
+This examples demonstates using background image and a single block type (no border).
 
 ####level_definition.txt
 ```
@@ -25,7 +25,7 @@ END_LEVEL
 ####moon_block_definitions.txt
 ```
 #block definitions
-bdef symbol:l width:100 height:100 hit_points:3 fill-3:color(RGB(244,248,129)) fill-2:color(RGB(205,208,112)) fill-1:color(RGB(154,157,84))
+bdef symbol:l width:100 height:100  fill:color(RGB(154,157,84))
 
 #spacers definitions
 sdef symbol:- width:30
@@ -69,8 +69,8 @@ END_LEVEL
 default height:25 width:50 stroke:color(black)
 
 # block definitions
-bdef symbol:z hit_points:1 fill:image(block_images/zebra.jpg)
-bdef symbol:l hit_points:2 fill:image(block_images/zebra.jpg) fill-2:image(block_images/leopard.jpg)
+bdef symbol:z fill:image(block_images/zebra.jpg)
+bdef symbol:l fill:image(block_images/leopard.jpg) 
 
 # spacers definitions
 sdef symbol:- width:50
@@ -116,10 +116,10 @@ END_LEVEL
 ####arrows_block_definitions.txt
 ```
 # default values for blocks
-default height:25 width:50 stroke:color(black) hit_points:1
+default height:25 width:50 stroke:color(black)
 
 # block definitions
-bdef symbol:g hit_points:2 fill:color(lightGray) fill-2:color(gray)
+bdef symbol:g fill:color(lightGray)
 bdef symbol:b fill:color(blue)
 bdef symbol:y fill:color(yellow)
 bdef symbol:r fill:color(green)
@@ -168,10 +168,10 @@ END_LEVEL
 ####final_four_block_definitions.txt
 ```
 # default values for blocks
-default height:25 width:50 stroke:color(black) hit_points:1
+default height:25 width:50 stroke:color(black)
 
 # block definitions
-bdef symbol:G hit_points:2 fill:color(lightGray) fill-2:color(gray)
+bdef symbol:G fill:color(lightGray)
 bdef symbol:b fill:color(blue)
 bdef symbol:y fill:color(yellow)
 bdef symbol:r fill:color(red)
