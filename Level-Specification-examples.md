@@ -25,7 +25,7 @@ END_LEVEL
 #### moon_block_definitions.txt
 ```
 #block definitions
-bdef symbol:l width:100 height:100  fill:color(RGB(154,157,84))
+bdef symbol:l width:100 height:100 fill:color(RGB(154,157,84))
 
 #spacers definitions
 sdef symbol:- width:30
