@@ -3,7 +3,7 @@
 ### Overview
 This examples demonstates using background image and a single block type (no border).
 
-####level_definition.txt
+#### level_definition.txt
 ```
 START_LEVEL
 level_name:Square Moon
@@ -22,7 +22,7 @@ START_BLOCKS
 END_BLOCKS
 END_LEVEL
 ```
-####moon_block_definitions.txt
+#### moon_block_definitions.txt
 ```
 #block definitions
 bdef symbol:l width:100 height:100  fill:color(RGB(154,157,84))
@@ -31,7 +31,7 @@ bdef symbol:l width:100 height:100  fill:color(RGB(154,157,84))
 sdef symbol:- width:30
 
 ```
-####Screenshot
+#### Screenshot
 ![Square Moon Screenshot](ass6/square_moon.png)
 
 
